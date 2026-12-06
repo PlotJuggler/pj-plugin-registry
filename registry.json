@@ -229,6 +229,48 @@
       }
     },
     {
+      "id": "cansub-stream",
+      "name": "CANsub CAN interface (Contributed)",
+      "version": "0.1.0",
+      "description": "Live CAN from a CSS Electronics CANsub over its WebSocket API, decoded to signals via DBC (J1939 and NMEA 2000 by PGN).",
+      "author": "CSS Electronics",
+      "publisher": "CSS Electronics",
+      "website": "https://www.csselectronics.com/products/can-fd-usb-interface-ethernet-cansub-2",
+      "repository": "https://github.com/CSS-Electronics/plotjuggler-cansub",
+      "license": "MIT",
+      "icon_url": "",
+      "category": "data_stream",
+      "tags": [
+        "cansub",
+        "can",
+        "can-fd",
+        "automotive",
+        "stream",
+        "realtime",
+        "community"
+      ],
+      "min_sdk_required": "0.28.0",
+      "min_plotjuggler_version": "4.2.0",
+      "platforms": {
+        "linux-arm64": {
+          "url": "https://github.com/CSS-Electronics/plotjuggler-cansub/releases/download/v0.1.0/cansub-stream-0.1.0-linux-arm64.zip",
+          "checksum": "sha256:fb05267ccd43cae5c5238140d6b1bf1b61b4f9cff9d1c7845ff49b22ddc7a24d"
+        },
+        "linux-x86_64": {
+          "url": "https://github.com/CSS-Electronics/plotjuggler-cansub/releases/download/v0.1.0/cansub-stream-0.1.0-linux-x86_64.zip",
+          "checksum": "sha256:409784851ece8fb526144388723f0f939be2ea413e34410adb9f4c626b4c9ff3"
+        },
+        "macos-arm64": {
+          "url": "https://github.com/CSS-Electronics/plotjuggler-cansub/releases/download/v0.1.0/cansub-stream-0.1.0-macos-arm64.zip",
+          "checksum": "sha256:ed7b97248f43766e116af53b639557695ac56dd85f58091122b932a7502b468c"
+        },
+        "windows-x86_64": {
+          "url": "https://github.com/CSS-Electronics/plotjuggler-cansub/releases/download/v0.1.0/cansub-stream-0.1.0-windows-x86_64.zip",
+          "checksum": "sha256:d2d8c8031f8bc6662f3fb5b1481d49f677d8b5fade9df2329db079770711aad1"
+        }
+      }
+    },
+    {
       "id": "csv-loader",
       "name": "CSV Loader",
       "version": "1.0.12",
