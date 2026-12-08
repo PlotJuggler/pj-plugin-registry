@@ -231,7 +231,7 @@
     {
       "id": "csv-loader",
       "name": "CSV Loader",
-      "version": "1.0.12",
+      "version": "1.0.13",
       "description": "Data loader for CSV files.",
       "author": "PlotJuggler Team",
       "publisher": "PlotJuggler",
@@ -249,24 +249,24 @@
       "min_sdk_required": "0.28.0",
       "platforms": {
         "linux-arm64": {
-          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/data_load_csv/v1.0.12/csv-loader-1.0.12-linux-aarch64.zip",
-          "checksum": "sha256:e4fda216d1df7dbb3cf7218d0b68609a0ec8af3b1928171878ddb5373a399086"
+          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/data_load_csv/v1.0.13/csv-loader-1.0.13-linux-aarch64.zip",
+          "checksum": "sha256:e91bc6c86a9646e7b24f41933ead74df4ff72090022857d5292a652cb8305a67"
         },
         "linux-x86_64": {
-          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/data_load_csv/v1.0.12/csv-loader-1.0.12-linux-x86_64.zip",
-          "checksum": "sha256:5a8e0ac37e102b223b1b3dc8d02432d9418821698ce4c9d96efe9475f0d6cf3c"
+          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/data_load_csv/v1.0.13/csv-loader-1.0.13-linux-x86_64.zip",
+          "checksum": "sha256:0b6140ec15afc66e6eb2f68756c4018ee76ebb7639b78cd3cc2f1eb6ae298fe1"
         },
         "macos-arm64": {
-          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/data_load_csv/v1.0.12/csv-loader-1.0.12-macos-arm64.zip",
-          "checksum": "sha256:6184c18f42459f968dfba38a1059307396c8e0b4574593159124509b7f22524f"
+          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/data_load_csv/v1.0.13/csv-loader-1.0.13-macos-arm64.zip",
+          "checksum": "sha256:69be561e5477309a040264e1fc56f2a26bd8d4886a64113f6e3522a000b5d556"
         },
         "windows-arm64": {
-          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/data_load_csv/v1.0.12/csv-loader-1.0.12-windows-arm64.zip",
-          "checksum": "sha256:3d49df4fc8922e2b1e4062935db0cc1ec701e870a785362d2668ed8715cb9945"
+          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/data_load_csv/v1.0.13/csv-loader-1.0.13-windows-arm64.zip",
+          "checksum": "sha256:f1ea2c93e58d7192e60ec07f12c4691482a99cf9bb3d7e5e7814ad14fbefb2f3"
         },
         "windows-x86_64": {
-          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/data_load_csv/v1.0.12/csv-loader-1.0.12-windows-x64.zip",
-          "checksum": "sha256:dc375daca248ce4d8002646f8c6394d320d1cb0328ac67f52cf828bb62613e1a"
+          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/data_load_csv/v1.0.13/csv-loader-1.0.13-windows-x64.zip",
+          "checksum": "sha256:c193dc8898e20fbc3f69f5013059188e51714d3b9cf879fa4eb5f2202c07200a"
         }
       }
     },
