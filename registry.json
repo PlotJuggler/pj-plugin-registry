@@ -1448,7 +1448,7 @@
     {
       "id": "toolbox-assistant-agent",
       "name": "Assistant Agent",
-      "version": "0.5.3",
+      "version": "0.5.4",
       "description": "We suggest using PlotJuggler's MCP server from Claude Code or Codex instead (github.com/PlotJuggler/plotjuggler-agent). A chat assistant inside PlotJuggler: ask about your topics, signals and objects (point clouds, images, scene entities), get their statistics, ask how to do something in PlotJuggler, and have it create its own derived series and objects, markers, plot tabs and 2D/3D scene views. It uses the Claude Code or Codex command-line tool already installed and signed in on your machine; the plugin stores no API keys. Linux, macOS and Windows.",
       "author": "PlotJuggler Team",
       "publisher": "PlotJuggler",
@@ -1468,24 +1468,24 @@
       "min_sdk_required": "0.40.0",
       "platforms": {
         "linux-arm64": {
-          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/toolbox_assistant_agent/v0.5.3/toolbox-assistant-agent-0.5.3-linux-aarch64.zip",
-          "checksum": "sha256:e24ce05027c0fe1ce8a9b76ea508cc8b051605908e01372a565ccdd80a4d21d8"
+          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/toolbox_assistant_agent/v0.5.4/toolbox-assistant-agent-0.5.4-linux-aarch64.zip",
+          "checksum": "sha256:66e078447cdd02dd131115a681170d7c4743d18605134acdee5ca49bb14d2213"
         },
         "linux-x86_64": {
-          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/toolbox_assistant_agent/v0.5.3/toolbox-assistant-agent-0.5.3-linux-x86_64.zip",
-          "checksum": "sha256:177463574b1765a820b43500537bb68ddd7af2111ec13dd25f2fcdd6980fed92"
+          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/toolbox_assistant_agent/v0.5.4/toolbox-assistant-agent-0.5.4-linux-x86_64.zip",
+          "checksum": "sha256:7762e804be3932720e9b53040b3794d23764f21c7b23a6819ba1b39e9a38cf8b"
         },
         "macos-arm64": {
-          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/toolbox_assistant_agent/v0.5.3/toolbox-assistant-agent-0.5.3-macos-arm64.zip",
-          "checksum": "sha256:a68008c7ca59064c2d8b25befd3dd8fa7e99bfac711040c51688e3c9be7b7ae4"
+          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/toolbox_assistant_agent/v0.5.4/toolbox-assistant-agent-0.5.4-macos-arm64.zip",
+          "checksum": "sha256:efb6c6e975c67e4418e8878f066bbb478a78f0ac22b7fb0aa1c641528917bfd1"
         },
         "windows-arm64": {
-          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/toolbox_assistant_agent/v0.5.3/toolbox-assistant-agent-0.5.3-windows-arm64.zip",
-          "checksum": "sha256:6cfd274d7beeefcade2e0a4e59421d4d84d4e478339f251cc55be298ed019357"
+          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/toolbox_assistant_agent/v0.5.4/toolbox-assistant-agent-0.5.4-windows-arm64.zip",
+          "checksum": "sha256:ebd3954292a4f7921f6702d2793da0ba7a47fa1d3df6d90469f700a9649ed213"
         },
         "windows-x86_64": {
-          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/toolbox_assistant_agent/v0.5.3/toolbox-assistant-agent-0.5.3-windows-x64.zip",
-          "checksum": "sha256:97dd65ccc09b1aacd0c30205f3904c8250e5d814720e503f0d4dd828e074dde2"
+          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/toolbox_assistant_agent/v0.5.4/toolbox-assistant-agent-0.5.4-windows-x64.zip",
+          "checksum": "sha256:5b97e436b4c19feebd17ddd5c80602fe303805dbcd65f14440c8a74e7bcb5e54"
         }
       }
     },
