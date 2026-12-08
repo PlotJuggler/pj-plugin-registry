@@ -403,7 +403,7 @@
     {
       "id": "foxglove-bridge",
       "name": "Foxglove Bridge",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "description": "Stream live ROS data from a Foxglove WebSocket server, such as foxglove_bridge running on your robot (the same server Foxglove Studio connects to).",
       "author": "PlotJuggler Team",
       "publisher": "PlotJuggler",
@@ -419,28 +419,28 @@
         "ros",
         "websocket"
       ],
-      "min_plotjuggler_version": "4.0.0",
+      "min_plotjuggler_version": "4.2.0",
       "min_sdk_required": "0.28.0",
       "platforms": {
         "linux-arm64": {
-          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/data_stream_foxglove_bridge/v1.4.0/foxglove-bridge-1.4.0-linux-aarch64.zip",
-          "checksum": "sha256:a085aa6cf31f8d9e1c85eb71684fc0fe023c8e721f975844d843aa9ac9de964c"
+          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/data_stream_foxglove_bridge/v1.4.1/foxglove-bridge-1.4.1-linux-aarch64.zip",
+          "checksum": "sha256:4b261f85a270d3573402c8840309f927d623ff2ebd5ba5f835b433f3f82da569"
         },
         "linux-x86_64": {
-          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/data_stream_foxglove_bridge/v1.4.0/foxglove-bridge-1.4.0-linux-x86_64.zip",
-          "checksum": "sha256:5aa157e17fe148a3a54e5413881486c1663a2c8ef041a6e33e8fd1aef67873b6"
+          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/data_stream_foxglove_bridge/v1.4.1/foxglove-bridge-1.4.1-linux-x86_64.zip",
+          "checksum": "sha256:ad475fdb8e258870ef997d8145bfae1f9b5a5012d25d9cb7b47516983bd0ead5"
         },
         "macos-arm64": {
-          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/data_stream_foxglove_bridge/v1.4.0/foxglove-bridge-1.4.0-macos-arm64.zip",
-          "checksum": "sha256:764614ed2efb7e6e0c1dd705da2d59615f91c16a2b12c7d857159d2126b7d129"
+          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/data_stream_foxglove_bridge/v1.4.1/foxglove-bridge-1.4.1-macos-arm64.zip",
+          "checksum": "sha256:3de19eddf316990501df1341ef89e0cd1408e63d6f5072522c2ba1a803ed5ed6"
         },
         "windows-arm64": {
-          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/data_stream_foxglove_bridge/v1.4.0/foxglove-bridge-1.4.0-windows-arm64.zip",
-          "checksum": "sha256:e42dcbddb9eb2198f516673f91dbc0ef5f7a80691b2dd1c27e92250031291bf8"
+          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/data_stream_foxglove_bridge/v1.4.1/foxglove-bridge-1.4.1-windows-arm64.zip",
+          "checksum": "sha256:0d7994ab5b0eaca89e79fe13fea9a60d705c9a5c81ea0c163b6b3b944f5126ec"
         },
         "windows-x86_64": {
-          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/data_stream_foxglove_bridge/v1.4.0/foxglove-bridge-1.4.0-windows-x64.zip",
-          "checksum": "sha256:3fcd9a274332d769da002f4cd7591178cf4d9037885e46ba0c73b9fa8f62e84d"
+          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/data_stream_foxglove_bridge/v1.4.1/foxglove-bridge-1.4.1-windows-x64.zip",
+          "checksum": "sha256:928e65fcbb9705b4408a59b3c353db08453204338c4a292ef1e3bb00824155b0"
         }
       }
     },
