@@ -1660,7 +1660,7 @@
     {
       "id": "toolbox-quaternion",
       "name": "Quaternion to RPY",
-      "version": "1.0.2",
+      "version": "1.1.0",
       "description": "Converts quaternion (x, y, z, w) time series into Roll, Pitch, Yaw angles with optional unwrapping and degree/radian output.",
       "author": "PlotJuggler Team",
       "publisher": "PlotJuggler",
@@ -1679,24 +1679,24 @@
       "min_sdk_required": "0.28.0",
       "platforms": {
         "linux-arm64": {
-          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/toolbox_quaternion/v1.0.2/toolbox-quaternion-1.0.2-linux-aarch64.zip",
-          "checksum": "sha256:18b34ba739a1954663e8d189cf3ebae8548d28abdf0bcff143c4d0f49cd7e3c9"
+          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/toolbox_quaternion/v1.1.0/toolbox-quaternion-1.1.0-linux-aarch64.zip",
+          "checksum": "sha256:e701312d4f942999c9ce186f98656d4c7e4947ce5dbe880670319c3faf844299"
         },
         "linux-x86_64": {
-          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/toolbox_quaternion/v1.0.2/toolbox-quaternion-1.0.2-linux-x86_64.zip",
-          "checksum": "sha256:ead84b3988a6ad68306d9574770144eb627212103badd585ad04adf281bbb2ba"
+          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/toolbox_quaternion/v1.1.0/toolbox-quaternion-1.1.0-linux-x86_64.zip",
+          "checksum": "sha256:7e19b0f9f50e49fd0a5ea2060867637abae78757130afe83a1e9576b06248f6f"
         },
         "macos-arm64": {
-          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/toolbox_quaternion/v1.0.2/toolbox-quaternion-1.0.2-macos-arm64.zip",
-          "checksum": "sha256:88b8e0483e0929e4add276bc712acc3d6f01a93ebe45f2e285c9c6eb505e9590"
+          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/toolbox_quaternion/v1.1.0/toolbox-quaternion-1.1.0-macos-arm64.zip",
+          "checksum": "sha256:675ee5213b20798950dc181a68d2f0443437ecc44b6a9451e20f678dc7ffd77f"
         },
         "windows-arm64": {
-          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/toolbox_quaternion/v1.0.2/toolbox-quaternion-1.0.2-windows-arm64.zip",
-          "checksum": "sha256:12a2067c4ed88d5c618af0a4460f836228259366c4c60697a9203fb5aa2f92e2"
+          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/toolbox_quaternion/v1.1.0/toolbox-quaternion-1.1.0-windows-arm64.zip",
+          "checksum": "sha256:2887338c9c6288ebf60e46393152d76d6181a1984084415303209eae504e154d"
         },
         "windows-x86_64": {
-          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/toolbox_quaternion/v1.0.2/toolbox-quaternion-1.0.2-windows-x64.zip",
-          "checksum": "sha256:f6e73ed6f0bee6e946d722a87ddf46da1faf037681f10ffeb46c54f9b8a1c548"
+          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/toolbox_quaternion/v1.1.0/toolbox-quaternion-1.1.0-windows-x64.zip",
+          "checksum": "sha256:9a2275080067cff23cd7807877a2c8bb871358ea8f1f8db7548fccdfbdcac4f1"
         }
       }
     },
