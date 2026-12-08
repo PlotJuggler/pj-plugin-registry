@@ -1752,7 +1752,7 @@
     {
       "id": "udp-server",
       "name": "UDP Server",
-      "version": "0.9.3",
+      "version": "0.9.4",
       "description": "Real-time data streaming via UDP. Supports unicast and multicast IPv4/IPv6.",
       "author": "PlotJuggler Team",
       "publisher": "PlotJuggler",
@@ -1768,28 +1768,28 @@
         "network",
         "multicast"
       ],
-      "min_plotjuggler_version": "4.0.0",
+      "min_plotjuggler_version": "4.2.0",
       "min_sdk_required": "0.28.0",
       "platforms": {
         "linux-arm64": {
-          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/data_stream_udp/v0.9.3/udp-server-0.9.3-linux-aarch64.zip",
-          "checksum": "sha256:57e3c9bed4acf8b435015068ea2f9f4fb5b87af4ecd6b2254f00fbf53688c94f"
+          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/data_stream_udp/v0.9.4/udp-server-0.9.4-linux-aarch64.zip",
+          "checksum": "sha256:c93e455aeae26f5783dd44e25341df230f6de0300cea0e13c42dafb364c3892c"
         },
         "linux-x86_64": {
-          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/data_stream_udp/v0.9.3/udp-server-0.9.3-linux-x86_64.zip",
-          "checksum": "sha256:55b4cfc03c72d8fa89fd95b1f01da7e14263a418dc13a783b252ad82a86cb547"
+          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/data_stream_udp/v0.9.4/udp-server-0.9.4-linux-x86_64.zip",
+          "checksum": "sha256:90507d958eb81a1f50508ad9a03dcf71550a4dd6e1e24c04d2951b43a3a27965"
         },
         "macos-arm64": {
-          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/data_stream_udp/v0.9.3/udp-server-0.9.3-macos-arm64.zip",
-          "checksum": "sha256:038a5bb5f88b8cb031621ad5c5596347fc53b2cf157435e31ad995abfe1230e0"
+          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/data_stream_udp/v0.9.4/udp-server-0.9.4-macos-arm64.zip",
+          "checksum": "sha256:3152ea766d30c401a04ebebada635d6d2a45f4ccf650f685cdda9f97aa5fa132"
         },
         "windows-arm64": {
-          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/data_stream_udp/v0.9.3/udp-server-0.9.3-windows-arm64.zip",
-          "checksum": "sha256:7231ad233024e0fa5ce283be2c80fb698ea38899cd632ce0ef34935d9d1161dd"
+          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/data_stream_udp/v0.9.4/udp-server-0.9.4-windows-arm64.zip",
+          "checksum": "sha256:26c61d0cf9e32cd7c81e345d766a294d54e92547eab220b21c922ed6263afa43"
         },
         "windows-x86_64": {
-          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/data_stream_udp/v0.9.3/udp-server-0.9.3-windows-x64.zip",
-          "checksum": "sha256:07d876eaa9cd3ae2d2da1d38a179b295e9dcf5bf140213250b07a508f077112a"
+          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/data_stream_udp/v0.9.4/udp-server-0.9.4-windows-x64.zip",
+          "checksum": "sha256:b7c58be69cdba8b4a88a8808b19d883ec7e1ccdd8415373ad219216e70258283"
         }
       }
     },
