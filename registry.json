@@ -1886,7 +1886,7 @@
     {
       "id": "webrtc-client",
       "name": "WebRTC Video Client",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "description": "Watch live H.264 camera video from a WebRTC (WHEP) server such as mediamtx, go2rtc, LiveKit or Cloudflare Stream, next to your plots. Each camera reconnects on its own, and the cameras on a mediamtx server can be discovered automatically.",
       "author": "PlotJuggler Team",
       "publisher": "PlotJuggler",
@@ -1906,28 +1906,28 @@
         "realtime",
         "libdatachannel"
       ],
-      "min_plotjuggler_version": "4.0.0",
+      "min_plotjuggler_version": "4.2.0",
       "min_sdk_required": "0.28.0",
       "platforms": {
         "linux-arm64": {
-          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/data_stream_webrtc/v1.0.5/webrtc-client-1.0.5-linux-aarch64.zip",
-          "checksum": "sha256:3f117496e9048b878b325bcbc905eaf3caa44a0d109164c68168b613b9717e1f"
+          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/data_stream_webrtc/v1.0.6/webrtc-client-1.0.6-linux-aarch64.zip",
+          "checksum": "sha256:5bf43f7381a296701eddd5f4de9e7a95e9c03f3572e241fb433c1567d66c0028"
         },
         "linux-x86_64": {
-          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/data_stream_webrtc/v1.0.5/webrtc-client-1.0.5-linux-x86_64.zip",
-          "checksum": "sha256:d5d34ab5765be183c1c95329553a65d6ac2aed223fcb2325ea7acee94e78e3c3"
+          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/data_stream_webrtc/v1.0.6/webrtc-client-1.0.6-linux-x86_64.zip",
+          "checksum": "sha256:35af0519a7363621d7e13e1791d7252d43d9ff1ac0c9412c5c48f1cf4a86cee9"
         },
         "macos-arm64": {
-          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/data_stream_webrtc/v1.0.5/webrtc-client-1.0.5-macos-arm64.zip",
-          "checksum": "sha256:a89ac109f4561f684561aea5c202d4868ee3834d590aa5edb96a1b2f72f6723c"
+          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/data_stream_webrtc/v1.0.6/webrtc-client-1.0.6-macos-arm64.zip",
+          "checksum": "sha256:4a86ca34b9278c01675ba80e2ee74dd58f6e34eb45457c1a602c74954cc795b9"
         },
         "windows-arm64": {
-          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/data_stream_webrtc/v1.0.5/webrtc-client-1.0.5-windows-arm64.zip",
-          "checksum": "sha256:affd13165a8e04f02c56f5564454fd4718ce235beda7e17eb6e22d682533047d"
+          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/data_stream_webrtc/v1.0.6/webrtc-client-1.0.6-windows-arm64.zip",
+          "checksum": "sha256:e8b861d5649d65dd2c324b0699a170780cc4f03fde517f5647c25a1b44c2c388"
         },
         "windows-x86_64": {
-          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/data_stream_webrtc/v1.0.5/webrtc-client-1.0.5-windows-x64.zip",
-          "checksum": "sha256:b7936cf726e99119b63cd02a2211bb23cb8849b61c42079925b0fd7197127893"
+          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/data_stream_webrtc/v1.0.6/webrtc-client-1.0.6-windows-x64.zip",
+          "checksum": "sha256:ca5e97b2e583eefa6b2d3a698d19269655653e4c64960beab6a002ab0fa535d1"
         }
       }
     },
