@@ -1206,7 +1206,7 @@
     {
       "id": "ros-parser",
       "name": "ROS CDR Parser",
-      "version": "1.5.0",
+      "version": "1.5.1",
       "description": "Decodes ROS 1 and ROS 2 messages, with definitions in .msg or IDL form, into plottable fields. Common sensor and visualization messages (images, point clouds, occupancy grids, grid maps, TF, markers, and yolo_msgs detections as image annotations) are shown in the 2D image and 3D scene views.",
       "author": "PlotJuggler Team",
       "publisher": "PlotJuggler",
@@ -1230,24 +1230,24 @@
       "min_sdk_required": "0.28.0",
       "platforms": {
         "linux-arm64": {
-          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/parser_ros/v1.5.0/ros-parser-1.5.0-linux-aarch64.zip",
-          "checksum": "sha256:9b2ac3195e47d0bf6320e49ad3b595ac59684c4b0717c932239c8fdfaf5a166e"
+          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/parser_ros/v1.5.1/ros-parser-1.5.1-linux-aarch64.zip",
+          "checksum": "sha256:bc30f7cd9ef7637fd427d5155c5b44f71d66de0b367a50bf59dfe1a28d3399c2"
         },
         "linux-x86_64": {
-          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/parser_ros/v1.5.0/ros-parser-1.5.0-linux-x86_64.zip",
-          "checksum": "sha256:18294ff2ac6eb6bbabee3316e0fd3a6962c8c56119b7fd29849a3bd3e1b12c79"
+          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/parser_ros/v1.5.1/ros-parser-1.5.1-linux-x86_64.zip",
+          "checksum": "sha256:8ce6ed6f0724fa89cc9f3c16076808599beb554e73eb6c3a32fa308e39eafc5d"
         },
         "macos-arm64": {
-          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/parser_ros/v1.5.0/ros-parser-1.5.0-macos-arm64.zip",
-          "checksum": "sha256:36170706ee50908518e9f5657d4a39d292e364349f08a39dfde7b11e952f82ea"
+          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/parser_ros/v1.5.1/ros-parser-1.5.1-macos-arm64.zip",
+          "checksum": "sha256:0c5fa582f3cff74f49ef8458be09905a66c29fe0dcc5cce256ded5e89c551267"
         },
         "windows-arm64": {
-          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/parser_ros/v1.5.0/ros-parser-1.5.0-windows-arm64.zip",
-          "checksum": "sha256:f6019342eb664d1728baaae46a9450b1d406cc60cd24d12bd52523c7b89c5499"
+          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/parser_ros/v1.5.1/ros-parser-1.5.1-windows-arm64.zip",
+          "checksum": "sha256:f7545d5f72ed5f49c7d060ed751abb2c8a665c373048bfeb8b3d2e12557218d4"
         },
         "windows-x86_64": {
-          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/parser_ros/v1.5.0/ros-parser-1.5.0-windows-x64.zip",
-          "checksum": "sha256:44c095c2bbcdc1de680e4d6ce72109e61c3fcbe6a5f865b1672c77db029fda09"
+          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/parser_ros/v1.5.1/ros-parser-1.5.1-windows-x64.zip",
+          "checksum": "sha256:786dd4ae204fee4a33d4d5c79b4192a46d345993769f05f3036d5799672c257f"
         }
       }
     },
