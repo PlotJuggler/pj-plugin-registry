@@ -1492,7 +1492,7 @@
     {
       "id": "toolbox-data-exporter",
       "name": "CSV/Parquet Exporter",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Export selected time series to CSV or Parquet files.",
       "author": "PlotJuggler Team",
       "publisher": "PlotJuggler",
@@ -1511,24 +1511,24 @@
       "min_sdk_required": "0.28.0",
       "platforms": {
         "linux-arm64": {
-          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/toolbox_data_exporter/v1.0.0/toolbox-data-exporter-1.0.0-linux-aarch64.zip",
-          "checksum": "sha256:abb17d9ce66668a9fc647603d3e94d9df947b4d843bfbef42191ea93f5affcb0"
+          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/toolbox_data_exporter/v1.0.1/toolbox-data-exporter-1.0.1-linux-aarch64.zip",
+          "checksum": "sha256:250c56b79752a79a07afcb5215ee0d0d8117b6dedb39c2bd943baf5c36c296c4"
         },
         "linux-x86_64": {
-          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/toolbox_data_exporter/v1.0.0/toolbox-data-exporter-1.0.0-linux-x86_64.zip",
-          "checksum": "sha256:2b1c1dfd0bb9c95b5a985c4f7fbd05dd44dd2a2e7f97dd6e2b4166a2b8c5f141"
+          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/toolbox_data_exporter/v1.0.1/toolbox-data-exporter-1.0.1-linux-x86_64.zip",
+          "checksum": "sha256:eb13007c1fbdef898f503f9c0ac35a45e4a38a037e4922dda2c1086cfaf6bcab"
         },
         "macos-arm64": {
-          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/toolbox_data_exporter/v1.0.0/toolbox-data-exporter-1.0.0-macos-arm64.zip",
-          "checksum": "sha256:c85a5bbed80d0ef298266cc403f9ab10667a6442f8078575ba09e70813c510f0"
+          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/toolbox_data_exporter/v1.0.1/toolbox-data-exporter-1.0.1-macos-arm64.zip",
+          "checksum": "sha256:bafddb7d5f1424263a871e3d46fc896a4efd068142d575a388b60a91eae8944e"
         },
         "windows-arm64": {
-          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/toolbox_data_exporter/v1.0.0/toolbox-data-exporter-1.0.0-windows-arm64.zip",
-          "checksum": "sha256:4d8ccddc6d20cae195a852ac036208b578c63eaf440385775435601e0763f750"
+          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/toolbox_data_exporter/v1.0.1/toolbox-data-exporter-1.0.1-windows-arm64.zip",
+          "checksum": "sha256:1b48d9f6e25c8e079c9f7ede07b152121fb69fc0d6ad12a495adfd6c6700a792"
         },
         "windows-x86_64": {
-          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/toolbox_data_exporter/v1.0.0/toolbox-data-exporter-1.0.0-windows-x64.zip",
-          "checksum": "sha256:7e606ef565353bf59f72d2bad9b5ceb7091ac5ec4d9a22f12a584ad0f70e9ac5"
+          "url": "https://github.com/PlotJuggler/pj-official-plugins/releases/download/toolbox_data_exporter/v1.0.1/toolbox-data-exporter-1.0.1-windows-x64.zip",
+          "checksum": "sha256:52240a4f44867bfd3ee9076083571c2476ee3d05d0bd587852b972546f45fce2"
         }
       }
     },
