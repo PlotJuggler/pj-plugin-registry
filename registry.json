@@ -1792,6 +1792,47 @@
       }
     },
     {
+      "id": "trajectory-creator",
+      "name": "Trajectory Creator",
+      "version": "0.1.0",
+      "description": "Builds a 3D trajectory (a TF topic, optionally with a vehicle model) from scalar position and attitude series so it shows up in the 3D scene.",
+      "author": "Ricky Wu",
+      "publisher": "Ricky Wu",
+      "website": "https://github.com/RickyWu18/plotjuggler-drone",
+      "repository": "https://github.com/RickyWu18/plotjuggler-drone",
+      "license": "MIT",
+      "icon_url": "",
+      "category": "toolbox",
+      "tags": [
+        "trajectory",
+        "3d",
+        "tf",
+        "gps",
+        "drone",
+        "toolbox"
+      ],
+      "min_plotjuggler_version": "4.2.2",
+      "min_sdk_required": "0.38.0",
+      "platforms": {
+        "linux-arm64": {
+          "url": "https://github.com/RickyWu18/plotjuggler-drone/releases/download/toolbox_trajectory_creator/v0.1.0/trajectory-creator-0.1.0-linux-aarch64.zip",
+          "checksum": "sha256:15cd07b2a03ce526de02614653671a00f0fee43df4557cb0367d544d35d36347"
+        },
+        "linux-x86_64": {
+          "url": "https://github.com/RickyWu18/plotjuggler-drone/releases/download/toolbox_trajectory_creator/v0.1.0/trajectory-creator-0.1.0-linux-x86_64.zip",
+          "checksum": "sha256:9d63e4f5e1b9952abb3df391940f385887ccf60ee19c4ea12e0395aeb3293f3a"
+        },
+        "macos-arm64": {
+          "url": "https://github.com/RickyWu18/plotjuggler-drone/releases/download/toolbox_trajectory_creator/v0.1.0/trajectory-creator-0.1.0-macos-arm64.zip",
+          "checksum": "sha256:3314836359996199029025ddb3e6ba660f946f5f7d5335a90a8c3b6a10970781"
+        },
+        "windows-x86_64": {
+          "url": "https://github.com/RickyWu18/plotjuggler-drone/releases/download/toolbox_trajectory_creator/v0.1.0/trajectory-creator-0.1.0-windows-x64.zip",
+          "checksum": "sha256:ddda3c7568688e67e4fc81244a93ba71f57d0b4999874126d5071e7c11fe6773"
+        }
+      }
+    },
+    {
       "id": "udp-server",
       "name": "UDP Server",
       "version": "0.9.4",
