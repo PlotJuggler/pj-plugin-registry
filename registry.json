@@ -229,6 +229,48 @@
       }
     },
     {
+      "id": "cansub-stream",
+      "name": "CANsub CAN interface (Contributed)",
+      "version": "0.1.2",
+      "description": "Live CAN from a CSS Electronics CANsub over its WebSocket API, decoded to signals via DBC (J1939 and NMEA 2000 by PGN). Config keys for AI agents (MCP start_stream): host, channel, nominal_bitrate, dbc, protocol (raw, j1939, nmea2000).",
+      "author": "CSS Electronics",
+      "publisher": "CSS Electronics",
+      "website": "https://www.csselectronics.com/products/can-fd-usb-interface-ethernet-cansub-2",
+      "repository": "https://github.com/CSS-Electronics/plotjuggler-cansub",
+      "license": "MIT",
+      "icon_url": "",
+      "category": "data_stream",
+      "tags": [
+        "cansub",
+        "can",
+        "can-fd",
+        "automotive",
+        "stream",
+        "realtime",
+        "community"
+      ],
+      "min_sdk_required": "0.28.0",
+      "min_plotjuggler_version": "4.2.0",
+      "platforms": {
+        "linux-arm64": {
+          "url": "https://github.com/CSS-Electronics/plotjuggler-cansub/releases/download/v0.1.2/cansub-stream-0.1.2-linux-arm64.zip",
+          "checksum": "sha256:d2720d80f42f82ef367cfbb415a4ecc7e04c17137ceeb4f21d2e6c680eda5563"
+        },
+        "linux-x86_64": {
+          "url": "https://github.com/CSS-Electronics/plotjuggler-cansub/releases/download/v0.1.2/cansub-stream-0.1.2-linux-x86_64.zip",
+          "checksum": "sha256:fb4e21868a6ec9e9adbbb2f082d401f49682b340447a08936e4e9f0507285e09"
+        },
+        "macos-arm64": {
+          "url": "https://github.com/CSS-Electronics/plotjuggler-cansub/releases/download/v0.1.2/cansub-stream-0.1.2-macos-arm64.zip",
+          "checksum": "sha256:d14dc00aa8fa5d87af0c57dac58d2073bdafbb0cc35be053eeb8fa03f31bd82b"
+        },
+        "windows-x86_64": {
+          "url": "https://github.com/CSS-Electronics/plotjuggler-cansub/releases/download/v0.1.2/cansub-stream-0.1.2-windows-x86_64.zip",
+          "checksum": "sha256:3195bf51d8e4f64bb33b7c0d335afbe39c7be9f573733a2d0f4a50be475131cd"
+        }
+      }
+    },
+    {
       "id": "csv-loader",
       "name": "CSV Loader",
       "version": "1.0.13",
