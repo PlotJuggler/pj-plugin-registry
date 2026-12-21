@@ -1246,6 +1246,52 @@
       }
     },
     {
+      "id": "raw-can-csv-loader",
+      "name": "CANedge / CANsub CSV Loader (Contributed)",
+      "version": "0.1.0",
+      "description": "Data loader for raw CAN CSV files from CSS Electronics' CANedge (mdf2csv) and CANsub (webCAN, python-can-cansub), decoded to signals via DBC per channel (J1939 and NMEA 2000 by PGN).",
+      "author": "CSS Electronics",
+      "publisher": "CSS Electronics",
+      "website": "https://github.com/CSS-Electronics/plotjuggler-cansub",
+      "repository": "https://github.com/CSS-Electronics/plotjuggler-cansub",
+      "license": "MIT",
+      "icon_url": "",
+      "category": "data_loader",
+      "tags": [
+        "canedge",
+        "cansub",
+        "can",
+        "can-fd",
+        "automotive",
+        "file",
+        "loader",
+        "community"
+      ],
+      "file_extensions": [
+        ".csv"
+      ],
+      "min_sdk_required": "0.28.0",
+      "min_plotjuggler_version": "4.2.2",
+      "platforms": {
+        "linux-arm64": {
+          "url": "https://github.com/CSS-Electronics/plotjuggler-cansub/releases/download/raw-can-csv-loader-v0.1.0/raw-can-csv-loader-0.1.0-linux-arm64.zip",
+          "checksum": "sha256:44527693647c4bc3f0d3bd7c159aa38bc39c90055594095c4219311f65b8dcb0"
+        },
+        "linux-x86_64": {
+          "url": "https://github.com/CSS-Electronics/plotjuggler-cansub/releases/download/raw-can-csv-loader-v0.1.0/raw-can-csv-loader-0.1.0-linux-x86_64.zip",
+          "checksum": "sha256:7c2e81b002143d610d4c75a7e429f2a8e761dc29892e07203bd741ffe37eebd1"
+        },
+        "macos-arm64": {
+          "url": "https://github.com/CSS-Electronics/plotjuggler-cansub/releases/download/raw-can-csv-loader-v0.1.0/raw-can-csv-loader-0.1.0-macos-arm64.zip",
+          "checksum": "sha256:0217c7276fdcb529a638dc709a02a931c7e2dc8fb3b3afe880579476a3402ca8"
+        },
+        "windows-x86_64": {
+          "url": "https://github.com/CSS-Electronics/plotjuggler-cansub/releases/download/raw-can-csv-loader-v0.1.0/raw-can-csv-loader-0.1.0-windows-x86_64.zip",
+          "checksum": "sha256:90ad1fa7c37504753b064839f95d872e79073045a66bb7ec76b6b9acc1f98b5d"
+        }
+      }
+    },
+    {
       "id": "ros-parser",
       "name": "ROS CDR Parser",
       "version": "1.5.1",
